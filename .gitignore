@@ -1,0 +1,65 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+app-example
+
+
+# --- Extra Expo (older/newer folders) ---
+.expo-shared/
+.expo-dev/
+
+# --- Native iOS/Android (only if you run `expo prebuild` or open native projects) ---
+android/app/build/
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/**/xcuserdata/
+ios/**/project.xcworkspace/xcuserdata/
+
+# --- IDEs (optional) ---
+.idea/
+.vscode/
+
+# --- Caches & temps (optional) ---
+.cache/
+.prettiercache
+*.tmp
+*.swp
+Thumbs.db
